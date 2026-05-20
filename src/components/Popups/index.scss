@@ -1,0 +1,72 @@
+.contact-us-popup {
+  text-align: center;
+
+  .popup-modal {
+    .header {
+      border: none;
+    }
+    .backBtn{
+      // background-color: var();
+    }
+  
+
+    .content {
+      padding-top: 0;
+      font-family: "Montserrat";
+      font-size: 0.8rem;
+      ol {
+          list-style: none;  
+        padding-left: 1rem;
+        li{
+          padding-left: 1.2rem;
+          padding: 5px;
+        }
+      }
+      p {
+        padding-left: 1rem;
+      }
+      
+    }
+
+  }
+
+  .text3 {
+    a {
+      text-decoration: none;
+    }
+  }
+  a {
+    color: var(--yellow);
+    text-decoration: none;
+  }
+  
+
+.tc-list {
+  list-style-type: lower-alpha !important; 
+  padding-left: 1.5rem !important;
+}
+
+.tc-list li::marker {
+  color: var(--yellow) ;
+}
+
+  .semi_bold{
+        font-family: "Montserrat";
+     font-size: 16px;
+     font-weight: 600;
+     letter-spacing: .022rem;
+     //.sub_semi_bold and li are same css
+       li{
+       font-family: "Montserrat";
+    font-size: 15px;
+       letter-spacing: .022rem;
+         font-weight: 400;
+  }
+  }
+  .bold{
+      font-family: "Montserrat";
+     font-size: 17px;
+     font-weight: 700;
+  }
+
+}

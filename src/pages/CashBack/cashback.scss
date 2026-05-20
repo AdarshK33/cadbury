@@ -1,0 +1,117 @@
+.cashBackPage {
+
+  text-align: -webkit-center;
+  position: relative;
+
+  .header {
+    h3 {
+      color: var(--white);
+      font-size: 1.5rem;
+      font-weight: 500;
+    }
+  }
+
+  .content-amazon {
+    // padding: 2rem;
+    justify-items: center;
+    // text-align: justify;
+    p {
+      color: #000000;
+      font-size: 1.1rem;
+      span {
+        color: #ed1c24;
+        font-size: 1.1rem;
+      }
+    }
+  }
+
+  .buttonSection {
+    position: relative;
+    margin-top: 2rem;
+    // margin-bottom: 1rem;
+  }
+
+  .content-upi {
+    margin-top: 3rem;
+  }
+
+  .toggle-container {
+    background-color: #fff;
+    display: flex;
+    width: 85%;
+    border: 0.8px solid #FFF; /* outer border */
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    height: 3.5em;
+  }
+
+  .toggle-option {
+    font-size: 1.02rem;
+    letter-spacing: 0.05rem;
+    flex: 1;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: bold;
+    color: #000000;
+    transition: all 0.3s ease; /* smoother */
+    border-radius: 5px;
+    // border: 1px solid #F2F2F2;
+    background:  #F2F2F2;
+    margin: 3px;
+  }
+
+  .toggle-option.active {
+    color: #000000;
+border-radius: 5px;
+background: linear-gradient(180deg, #FED626 0%, #FBB32E 100%), linear-gradient(90deg, #FFDA4E 0%, #EDBA29 31.98%, #D8A517 68.02%, #F6BE21 100%), linear-gradient(180deg, #7F0D75 0%, #B52B88 45.19%, #F74F9E 100%);
+    margin: 3px;
+  }
+
+  .inputGroup p {
+    color: #da251d !important;
+    font-size: 0.786rem;
+    font-weight: 400;
+    position: relative;
+    margin: 0px;
+    top: 0.2rem;
+    letter-spacing: 0.03rem;
+  }
+
+  input,
+  select {
+    width: 85% !important;
+    font-size: 1rem !important;
+    color: #000000 !important;
+
+    background: #fff !important;
+    border-radius: 50px !important;
+    border: 1px solid black !important;
+    text-align: center;
+    // box-shadow: 0 4px 4px #0000001f inset;
+    line-height: 1.5rem;
+    font-weight: 700;
+    option {
+      color: #000000 !important;
+    }
+  }
+}
+input::placeholder {
+  text-align: center;
+  color: #000000 !important;
+}
+
+.messageSection {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.message {
+  position: absolute;
+  color: var(--yellow);
+  font-size: 0.786rem;
+  top: 0.5rem;
+  letter-spacing: 0.03rem;
+}

@@ -1,0 +1,242 @@
+@import "../styles/global";
+
+$BASE_URL:"https://bigcity-s3.s3.ap-south-1.amazonaws.com/cadbury-choco-cashback/assets/";
+
+.main-layout {
+  @include flex(column, space-between, center, 1rem, normal);
+  min-height: 100%;
+  text-align: center;
+
+  &.gap {
+    row-gap: 0.5rem;
+  }
+  &.hidden {
+    overflow: hidden;
+    max-height: 100vh;
+    max-height: 100svh;
+    .content {
+      overflow: scroll;
+    }
+  }
+
+  .main-logo {
+    width: 25%;
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+  }
+
+  header {
+    flex-shrink: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    z-index: 3;
+    padding: 1rem;
+    &.end {
+      justify-content: flex-end;
+    }
+    .menu-logo {
+      max-width: 80px;
+      cursor: pointer;
+      bottom: unset;
+      right: unset;
+      left: 5%;
+    }
+    .menu-icon {
+      transition: transform 0.3s;
+      cursor: pointer;
+      max-width: 80px;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+  .back-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 10%;
+    max-width: 45px;
+  }
+
+  .content {
+    z-index: 2;
+    flex: 1;
+    width: 100%;
+    @include flex(column, start, center, normal, normal);
+    position: relative;
+
+    &.upload-image,
+    &.share {
+      img {
+        border-radius: 0.5rem;
+      }
+    }
+  }
+
+  .top-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+
+
+    .top-logo {
+      max-width: 100%;
+       
+
+      @include flex(column, center, center, normal, normal);
+      .main-img {
+        // max-width: 100%;
+       max-width: 89%;
+        margin-top: 2rem;
+      }
+      
+      .reward-price-img{
+        position: absolute;
+        top: 70% ;
+    max-width: 160px;
+      }
+      .zoom-main-img{
+         
+       max-width: 130%;
+        margin-top: 2rem;
+      }
+      
+     
+    
+    }
+    .top-slider {
+      width: 100%;
+    }
+  }
+  .Won-page{
+    width: 100%;
+   .top_won_section {
+     contain: layout paint;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+    //bg
+
+ &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("#{$BASE_URL}images/YOU_WON_PAGE_VECTOR.png") no-repeat top center;
+    background-size: 100%;
+    opacity: 0.20; // 👈 adjust opacity here
+    z-index: -1;
+  }
+  height: 100vh;
+  height: 100svh;
+
+  // @media screen and (min-width: 768px) {
+  //   display: block;
+  //   margin: 0 auto;
+  //   max-width: 450px;
+  // }
+
+    .top-logo {
+      max-width: 100%;
+   
+//bg
+
+
+      @include flex(column, center, center, normal, normal);
+     
+       .won-img{
+            max-width: 85%;
+            margin-top: 3em;
+       }
+     .reward-img{
+        max-width: 75%;
+                  height: auto;
+                  margin-top: 1rem;
+     }
+
+    }
+    .top-slider {
+      width: 100%;
+    }
+    .lottie-container {
+  will-change: transform;
+}
+  }
+}
+  .thank_you_section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+  height: 100vh;
+  height: 100svh;
+
+  /* STARS ONLY (no opacity here) */
+  // background:
+  //   url("#{$BASE_URL}images/star_top.png") no-repeat,
+  //   url("#{$BASE_URL}images/star_bottom.png") no-repeat;
+  // background-size: auto, auto;
+  // background-position:
+  //   left 3vw top 35vh,
+  //   right 4vw bottom 35vh;
+  //   image-rendering: auto;
+transform: translateZ(0);
+will-change: transform;
+
+  /* VECTOR BACKGROUND LAYER */
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("#{$BASE_URL}images/THANK_YOU_PAGE_VECTOR.png") no-repeat center center;
+    background-size: cover;
+    opacity: 0.20; /* 👈 adjust opacity here */
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  /* CONTENT ABOVE BACKGROUND */
+  > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .top-logo {
+    max-width: 100%;
+    @include flex(column, center, center, normal, normal);
+
+    .thank_you_img {
+      max-width: 85%;
+      width: min(85%, 320px);
+      margin-top: 3.3rem;
+    }
+
+    .gift_img {
+         image-rendering: auto;
+transform: translateZ(0);
+      max-width: 50%;
+      margin: 40px;
+      width: min(50%, 280px);
+    }
+  }
+
+  .ty-sub {
+    width: 85%;
+    text-align: center;
+    margin: 2rem auto 0;
+    color: var(--white);
+    line-height: 1.2rem;
+  }
+}
+
+}
